@@ -60,7 +60,7 @@ namespace 課題2._27
             SetComboItems(days);
 
             // 画像
-            pnlImage.BackgroundImage = Image.FromFile("IMG_6685.jpg");
+            pnlImage.BackgroundImage = Properties.Resources.IMG_6685;
             pnlImage.BackgroundImageLayout = ImageLayout.Zoom;
         }
 

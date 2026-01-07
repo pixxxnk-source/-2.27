@@ -80,7 +80,7 @@ namespace 課題2._27
                 txtPart4.Text
             };
 
-            string result = string.Join(".", parts);
+            string result = string.Join(",", parts);
 
             txtReturn.Text = result;
             ReturnValue = result;

@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form2));
             this.lblGetValue = new System.Windows.Forms.Label();
             this.lblSplit = new System.Windows.Forms.Label();
             this.lblFormForm1 = new System.Windows.Forms.Label();
@@ -61,100 +62,112 @@
             // lblGetValue
             // 
             this.lblGetValue.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.lblGetValue.Location = new System.Drawing.Point(27, 51);
+            this.lblGetValue.Location = new System.Drawing.Point(12, 26);
+            this.lblGetValue.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblGetValue.Name = "lblGetValue";
-            this.lblGetValue.Size = new System.Drawing.Size(96, 24);
+            this.lblGetValue.Size = new System.Drawing.Size(44, 12);
             this.lblGetValue.TabIndex = 0;
             this.lblGetValue.Text = "取得値";
             // 
             // lblSplit
             // 
             this.lblSplit.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.lblSplit.Location = new System.Drawing.Point(27, 109);
+            this.lblSplit.Location = new System.Drawing.Point(12, 54);
+            this.lblSplit.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblSplit.Name = "lblSplit";
-            this.lblSplit.Size = new System.Drawing.Size(78, 24);
+            this.lblSplit.Size = new System.Drawing.Size(36, 12);
             this.lblSplit.TabIndex = 1;
             this.lblSplit.Text = "分割";
             // 
             // lblFormForm1
             // 
             this.lblFormForm1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.lblFormForm1.Location = new System.Drawing.Point(170, 51);
+            this.lblFormForm1.Location = new System.Drawing.Point(78, 26);
+            this.lblFormForm1.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblFormForm1.Name = "lblFormForm1";
-            this.lblFormForm1.Size = new System.Drawing.Size(329, 34);
+            this.lblFormForm1.Size = new System.Drawing.Size(152, 17);
             this.lblFormForm1.TabIndex = 2;
             // 
             // lblItem2
             // 
             this.lblItem2.AutoSize = true;
-            this.lblItem2.Location = new System.Drawing.Point(130, 156);
+            this.lblItem2.Location = new System.Drawing.Point(60, 78);
+            this.lblItem2.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblItem2.Name = "lblItem2";
-            this.lblItem2.Size = new System.Drawing.Size(34, 24);
+            this.lblItem2.Size = new System.Drawing.Size(17, 12);
             this.lblItem2.TabIndex = 3;
             this.lblItem2.Text = "②";
             // 
             // lblItem3
             // 
             this.lblItem3.AutoSize = true;
-            this.lblItem3.Location = new System.Drawing.Point(130, 208);
+            this.lblItem3.Location = new System.Drawing.Point(60, 104);
+            this.lblItem3.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblItem3.Name = "lblItem3";
-            this.lblItem3.Size = new System.Drawing.Size(34, 24);
+            this.lblItem3.Size = new System.Drawing.Size(17, 12);
             this.lblItem3.TabIndex = 4;
             this.lblItem3.Text = "③";
             // 
             // lblItem1
             // 
             this.lblItem1.AutoSize = true;
-            this.lblItem1.Location = new System.Drawing.Point(130, 109);
+            this.lblItem1.Location = new System.Drawing.Point(60, 54);
+            this.lblItem1.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblItem1.Name = "lblItem1";
-            this.lblItem1.Size = new System.Drawing.Size(34, 24);
+            this.lblItem1.Size = new System.Drawing.Size(17, 12);
             this.lblItem1.TabIndex = 5;
             this.lblItem1.Text = "①";
             // 
             // lblItem4
             // 
             this.lblItem4.AutoSize = true;
-            this.lblItem4.Location = new System.Drawing.Point(130, 257);
+            this.lblItem4.Location = new System.Drawing.Point(60, 128);
+            this.lblItem4.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblItem4.Name = "lblItem4";
-            this.lblItem4.Size = new System.Drawing.Size(34, 24);
+            this.lblItem4.Size = new System.Drawing.Size(17, 12);
             this.lblItem4.TabIndex = 6;
             this.lblItem4.Text = "④";
             // 
             // txtPart1
             // 
-            this.txtPart1.Location = new System.Drawing.Point(170, 101);
+            this.txtPart1.Location = new System.Drawing.Point(78, 50);
+            this.txtPart1.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.txtPart1.Name = "txtPart1";
-            this.txtPart1.Size = new System.Drawing.Size(329, 31);
+            this.txtPart1.Size = new System.Drawing.Size(154, 19);
             this.txtPart1.TabIndex = 7;
             // 
             // txtPart2
             // 
-            this.txtPart2.Location = new System.Drawing.Point(170, 149);
+            this.txtPart2.Location = new System.Drawing.Point(78, 74);
+            this.txtPart2.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.txtPart2.Name = "txtPart2";
-            this.txtPart2.Size = new System.Drawing.Size(329, 31);
+            this.txtPart2.Size = new System.Drawing.Size(154, 19);
             this.txtPart2.TabIndex = 8;
             // 
             // txtPart4
             // 
-            this.txtPart4.Location = new System.Drawing.Point(170, 250);
+            this.txtPart4.Location = new System.Drawing.Point(78, 125);
+            this.txtPart4.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.txtPart4.Name = "txtPart4";
-            this.txtPart4.Size = new System.Drawing.Size(329, 31);
+            this.txtPart4.Size = new System.Drawing.Size(154, 19);
             this.txtPart4.TabIndex = 9;
             // 
             // txtPart3
             // 
-            this.txtPart3.Location = new System.Drawing.Point(170, 201);
+            this.txtPart3.Location = new System.Drawing.Point(78, 100);
+            this.txtPart3.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.txtPart3.Name = "txtPart3";
-            this.txtPart3.Size = new System.Drawing.Size(329, 31);
+            this.txtPart3.Size = new System.Drawing.Size(154, 19);
             this.txtPart3.TabIndex = 10;
             // 
             // btnSplit
             // 
             this.btnSplit.BackColor = System.Drawing.Color.Yellow;
             this.btnSplit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.btnSplit.Location = new System.Drawing.Point(576, 8);
+            this.btnSplit.Location = new System.Drawing.Point(266, 4);
+            this.btnSplit.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.btnSplit.Name = "btnSplit";
-            this.btnSplit.Size = new System.Drawing.Size(89, 45);
+            this.btnSplit.Size = new System.Drawing.Size(41, 22);
             this.btnSplit.TabIndex = 11;
             this.btnSplit.Text = "分割";
             this.btnSplit.UseVisualStyleBackColor = false;
@@ -164,9 +177,10 @@
             // 
             this.btnTrimA.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnTrimA.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.btnTrimA.Location = new System.Drawing.Point(537, 109);
+            this.btnTrimA.Location = new System.Drawing.Point(248, 54);
+            this.btnTrimA.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.btnTrimA.Name = "btnTrimA";
-            this.btnTrimA.Size = new System.Drawing.Size(151, 45);
+            this.btnTrimA.Size = new System.Drawing.Size(70, 22);
             this.btnTrimA.TabIndex = 12;
             this.btnTrimA.Text = "空白削除A";
             this.btnTrimA.UseVisualStyleBackColor = false;
@@ -176,9 +190,10 @@
             // 
             this.btnTrimB.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.btnTrimB.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.btnTrimB.Location = new System.Drawing.Point(537, 168);
+            this.btnTrimB.Location = new System.Drawing.Point(248, 84);
+            this.btnTrimB.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.btnTrimB.Name = "btnTrimB";
-            this.btnTrimB.Size = new System.Drawing.Size(151, 45);
+            this.btnTrimB.Size = new System.Drawing.Size(70, 22);
             this.btnTrimB.TabIndex = 13;
             this.btnTrimB.Text = "空白削除B";
             this.btnTrimB.UseVisualStyleBackColor = false;
@@ -188,9 +203,10 @@
             // 
             this.btnMake.BackColor = System.Drawing.Color.Yellow;
             this.btnMake.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.btnMake.Location = new System.Drawing.Point(576, 193);
+            this.btnMake.Location = new System.Drawing.Point(266, 96);
+            this.btnMake.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.btnMake.Name = "btnMake";
-            this.btnMake.Size = new System.Drawing.Size(89, 45);
+            this.btnMake.Size = new System.Drawing.Size(41, 22);
             this.btnMake.TabIndex = 14;
             this.btnMake.Text = "形成";
             this.btnMake.UseVisualStyleBackColor = false;
@@ -199,15 +215,17 @@
             // lblStairs
             // 
             this.lblStairs.AutoSize = true;
-            this.lblStairs.Location = new System.Drawing.Point(27, 325);
+            this.lblStairs.Location = new System.Drawing.Point(12, 162);
+            this.lblStairs.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblStairs.Name = "lblStairs";
-            this.lblStairs.Size = new System.Drawing.Size(58, 48);
+            this.lblStairs.Size = new System.Drawing.Size(29, 24);
             this.lblStairs.TabIndex = 15;
             this.lblStairs.Text = "階段\r\n作成";
             // 
             // numericUpDown1
             // 
-            this.numericUpDown1.Location = new System.Drawing.Point(31, 392);
+            this.numericUpDown1.Location = new System.Drawing.Point(14, 196);
+            this.numericUpDown1.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.numericUpDown1.Maximum = new decimal(new int[] {
             10,
             0,
@@ -215,27 +233,29 @@
             0});
             this.numericUpDown1.Name = "numericUpDown1";
             this.numericUpDown1.ReadOnly = true;
-            this.numericUpDown1.Size = new System.Drawing.Size(74, 31);
+            this.numericUpDown1.Size = new System.Drawing.Size(34, 19);
             this.numericUpDown1.TabIndex = 16;
             this.numericUpDown1.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // lblReturn
             // 
             this.lblReturn.AutoSize = true;
-            this.lblReturn.Location = new System.Drawing.Point(27, 470);
+            this.lblReturn.Location = new System.Drawing.Point(12, 235);
+            this.lblReturn.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblReturn.Name = "lblReturn";
-            this.lblReturn.Size = new System.Drawing.Size(58, 24);
+            this.lblReturn.Size = new System.Drawing.Size(29, 12);
             this.lblReturn.TabIndex = 17;
             this.lblReturn.Text = "返却";
             // 
             // rtbStair
             // 
             this.rtbStair.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.rtbStair.Location = new System.Drawing.Point(134, 325);
+            this.rtbStair.Location = new System.Drawing.Point(62, 162);
+            this.rtbStair.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.rtbStair.Name = "rtbStair";
             this.rtbStair.ReadOnly = true;
             this.rtbStair.ScrollBars = System.Windows.Forms.RichTextBoxScrollBars.Vertical;
-            this.rtbStair.Size = new System.Drawing.Size(365, 98);
+            this.rtbStair.Size = new System.Drawing.Size(171, 51);
             this.rtbStair.TabIndex = 18;
             this.rtbStair.Text = "";
             // 
@@ -248,19 +268,21 @@
             // txtReturn
             // 
             this.txtReturn.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtReturn.Location = new System.Drawing.Point(134, 463);
+            this.txtReturn.Location = new System.Drawing.Point(62, 232);
+            this.txtReturn.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.txtReturn.Name = "txtReturn";
             this.txtReturn.ReadOnly = true;
-            this.txtReturn.Size = new System.Drawing.Size(365, 31);
+            this.txtReturn.Size = new System.Drawing.Size(170, 19);
             this.txtReturn.TabIndex = 20;
             // 
             // btnClose
             // 
             this.btnClose.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.btnClose.ForeColor = System.Drawing.Color.White;
-            this.btnClose.Location = new System.Drawing.Point(599, 449);
+            this.btnClose.Location = new System.Drawing.Point(271, 229);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(89, 45);
+            this.btnClose.Size = new System.Drawing.Size(46, 22);
             this.btnClose.TabIndex = 22;
             this.btnClose.Text = "Close";
             this.btnClose.UseVisualStyleBackColor = false;
@@ -270,9 +292,10 @@
             // 
             this.btnLoop.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.btnLoop.ForeColor = System.Drawing.Color.White;
-            this.btnLoop.Location = new System.Drawing.Point(599, 355);
+            this.btnLoop.Location = new System.Drawing.Point(276, 178);
+            this.btnLoop.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.btnLoop.Name = "btnLoop";
-            this.btnLoop.Size = new System.Drawing.Size(89, 45);
+            this.btnLoop.Size = new System.Drawing.Size(41, 22);
             this.btnLoop.TabIndex = 23;
             this.btnLoop.Text = "Loop";
             this.btnLoop.UseVisualStyleBackColor = false;
@@ -283,16 +306,17 @@
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.panel1.Controls.Add(this.btnSplit);
             this.panel1.Controls.Add(this.btnMake);
-            this.panel1.Location = new System.Drawing.Point(23, 43);
+            this.panel1.Location = new System.Drawing.Point(11, 22);
+            this.panel1.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(673, 257);
+            this.panel1.Size = new System.Drawing.Size(311, 128);
             this.panel1.TabIndex = 24;
             // 
             // Form2
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 24F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(739, 516);
+            this.ClientSize = new System.Drawing.Size(341, 258);
             this.Controls.Add(this.btnLoop);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.txtReturn);
@@ -314,6 +338,8 @@
             this.Controls.Add(this.lblSplit);
             this.Controls.Add(this.lblGetValue);
             this.Controls.Add(this.panel1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Margin = new System.Windows.Forms.Padding(1, 2, 1, 2);
             this.Name = "Form2";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form②";
